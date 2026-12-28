@@ -36,38 +36,31 @@
   </div>
 </header>
 <main id="main">
-<section class="hero fur-hero" data-enter aria-labelledby="hero-h">
-  <picture class="fur-hero-art" data-enter-media>
-    <source media="(max-width: 620px)" srcset="./media/furvivors-hero-mobile.webp">
-    <img src="./media/furvivors-hero.webp" width="1438" height="810" alt="" fetchpriority="high">
-  </picture>
-  <div class="wrap fur-hero-grid">
-    <div class="hero-text game-hero-copy">
-      <p class="eyebrow">Cat arena roguelite <span aria-hidden="true">·</span> In development</p>
-      <h1 class="fur-wordmark" id="hero-h"><img src="./media/furvivors-wordmark.webp" width="900" height="254" alt="Furvivors"></h1>
-      <p class="game-intro hero__lead">Build spells. Dodge the horde. Stay a tiny cat.</p>
-      <div class="actions">
-        <a class="btn btn--primary" href="./furvivors/">Explore Furvivors <span aria-hidden="true">→</span></a>
-        <a class="btn btn--secondary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
-      </div>
+<section class="hero showcase" data-enter aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1 id="hero-h">Our games</h1>
+      <p>Both titles are in development.</p>
     </div>
-  </div>
-</section>
-<section class="game-hero prism-hero prism" aria-labelledby="prism-heading">
-  <div class="wrap game-hero-grid">
-    <div class="game-hero-copy">
-      <p class="eyebrow">Gravity puzzle <span aria-hidden="true">·</span> In development</p>
-      <h2 class="prism-title" id="prism-heading">Gravity Prism <span>Gem Match</span></h2>
-      <p class="game-intro">Turn gravity to line up three gems. One match can start a cascade.</p>
-      <div class="actions">
-        <a class="btn btn--primary" href="./gravity-prism/">Explore Gravity Prism <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-    <div class="game-hero-art prism-art">
-      <picture>
-        <source media="(max-width: 620px)" srcset="./media/prism-landmark-mobile.webp">
-        <img src="./media/prism-landmark.webp" width="928" height="794" alt="The Great Prism refracts a beam into a spectrum inside a cavern." loading="lazy">
-      </picture>
+    <div class="games" data-enter-media>
+      <a class="cover" href="./furvivors/" aria-labelledby="fur-title">
+        <img class="cover-art" src="./media/furvivors-garden.webp" width="1200" height="800" alt="" fetchpriority="high">
+        <div class="cover-info">
+          <p class="eyebrow">Arena roguelite</p>
+          <h2 id="fur-title"><img src="./media/furvivors-wordmark.webp" width="900" height="254" alt="Furvivors"></h2>
+          <p>Build a spell and keep one tiny cat alive.</p>
+        </div>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a class="cover" href="./gravity-prism/" aria-labelledby="gem-title">
+        <img class="cover-art" src="./media/prism-key-art.webp" width="560" height="840" alt="" fetchpriority="high">
+        <div class="cover-info">
+          <p class="eyebrow">Gravity puzzle</p>
+          <h2 id="gem-title">Gravity Prism <span>Gem Match</span></h2>
+          <p>Turn gravity to set off a cascade of gems.</p>
+        </div>
+        <span aria-hidden="true">→</span>
+      </a>
     </div>
   </div>
 </section>
@@ -75,7 +68,7 @@
   <div class="wrap community-inner">
     <div>
       <h2 id="community-heading">Still Buggy Games</h2>
-      <p class="mo-wh__text">Both games are in development. Join our <strong>shared Discord</strong> to compare spell builds and puzzle solutions. Steam pages are coming soon.</p>
+      <p class="mo-wh__text">Join our <strong>shared Discord</strong> to compare spell builds and puzzle solutions. Steam pages are coming soon.</p>
     </div>
     <a class="btn btn--primary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
   </div>
