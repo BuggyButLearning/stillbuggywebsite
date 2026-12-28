@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gravity Prism: Gem Match | Still Buggy Games</title>
-<meta name="description" content="Turn gravity to line up three matching gems. See the Slantwise puzzle and join the Still Buggy Games Discord.">
+<meta name="description" content="Turn gravity and line up matching gems in a puzzle set in chambers of glass and crystal.">
 <meta name="site-kind" content="gaming">
 <meta name="page-type" content="software">
-<meta name="theme-color" content="#101b20">
+<meta name="theme-color" content="#0d132c">
 <link rel="canonical" href="https://stillbuggy.com/gravity-prism/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Buggy Games">
 <meta property="og:title" content="Gravity Prism: Gem Match | Still Buggy Games">
-<meta property="og:description" content="Turn gravity to line up three matching gems. See the Slantwise puzzle and join the Still Buggy Games Discord.">
+<meta property="og:description" content="Turn gravity and line up matching gems in a puzzle set in chambers of glass and crystal.">
 <meta property="og:url" content="https://stillbuggy.com/gravity-prism/">
 <meta property="og:image" content="https://stillbuggy.com/media/gravity-prism-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../media/bug.svg" type="image/svg+xml">
+<link rel="icon" href="../media/bug.svg?v=2" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/motion/motion.css">
 <link rel="stylesheet" href="../css/site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -24,11 +24,10 @@
 <script type="module" src="../assets/moments/moments.js"></script>
 </head>
 <body class="prism">
-<!-- Gaming. Photo hero, warm black and gold, Archivo, centre navigation, dark footer, word-highlight. Prism has a cool stone ground. -->
 <header class="nav">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="wrap nav-inner">
-    <a class="brand" href="../" aria-label="Still Buggy Games home"><img src="../media/bug.svg" width="34" height="34" alt=""><span>Still Buggy<span class="brand-games"> Games</span></span></a>
+    <a class="brand" href="../" aria-label="Still Buggy Games home"><img src="../media/bug.svg?v=2" width="34" height="34" alt="">Still Buggy Games</a>
     <nav class="nav__links" aria-label="Main navigation">
       <a class="nav__link" href="../furvivors/">Furvivors</a>
       <a class="nav__link" href="../gravity-prism/" aria-current="page">Gravity Prism</a>
@@ -37,53 +36,182 @@
   </div>
 </header>
 <main id="main">
-<section class="hero hero--photo prism-hero" aria-labelledby="hero-h" data-enter>
-  <div class="wrap hero-inner feature-grid">
-    <div class="hero-copy">
-      <p class="genre"><span></span> Gravity puzzle · In development</p>
-      <h1 id="hero-h">Gravity Prism:<br>Gem Match</h1>
-      <p class="hero-lead t-lead">Turn gravity to line up three matching gems.</p>
+<section class="hero game-hero prism-hero" data-enter aria-labelledby="hero-h">
+  <div class="wrap game-hero-grid">
+    <div class="hero-text game-hero-copy">
+      <p class="eyebrow">Gravity puzzle <span aria-hidden="true">·</span> In development</p>
+      <h1 class="prism-title" id="hero-h">Gravity Prism <span>Gem Match</span></h1>
+      <p class="game-intro hero__lead">Turn gravity to line up three gems. One match can start a cascade.</p>
       <div class="actions">
         <a class="btn btn--primary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
-        <a class="btn btn--secondary" href="#slantwise">See the puzzle</a>
+        <a class="btn btn--secondary" href="#slantwise">Explore the chambers <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-    <div class="prism-gallery">
-      <img src="../media/prism-key-art.webp" alt="Crystals float above an underground chamber." width="560" height="840" fetchpriority="high">
-      <img src="../media/prism-warm-glass.webp" alt="A gravity puzzle board with colourful gems and directional controls." width="560" height="1212">
+    <div class="game-hero-art prism-art" data-enter-media>
+      <picture>
+        <source media="(max-width: 620px)" srcset="../media/prism-landmark-mobile.webp">
+        <img src="../media/prism-landmark.webp" width="928" height="794" alt="The Great Prism refracts a beam into a spectrum inside a cavern." fetchpriority="high">
+      </picture>
     </div>
   </div>
 </section>
-<section class="section feature puzzle-section" id="slantwise" data-moment="word-highlight" aria-labelledby="puzzle-heading">
-  <div class="wrap feature-grid">
-    <div class="feature-copy">
-      <h2 id="puzzle-heading">The Slantwise puzzle</h2>
-      <p class="mo-wh__text">Which turn lines up three pink gems on a <strong>diagonal</strong>? Look at the board, then play the clip to watch the gems fall.</p>
+<section class="section chambers-section" id="slantwise" data-moment="word-highlight" aria-labelledby="chambers-heading">
+  <div class="wrap">
+    <header class="game-section-head">
+      <h2 id="chambers-heading">The glass chambers</h2>
+      <p class="mo-wh__text">Clear <strong>66 chambers</strong> across 12 regions. Choose a region to see how its puzzles work.</p>
+    </header>
+    <div class="atlas" role="radiogroup" aria-label="Campaign regions">
+      <input type="radio" name="region" id="region-01" aria-label="Turning Pools" checked>
+      <label for="region-01" title="Turning Pools">01</label>
+      <article>
+        <img src="../media/region-first-turn.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 01 · 6 chambers</p>
+          <h3>Turning Pools</h3>
+          <p>Every gem is already on the board. Turn gravity as often as you like to bring three of one color together and break their gold seals.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-02" aria-label="Twinfall">
+      <label for="region-02" title="Twinfall">02</label>
+      <article>
+        <img src="../media/region-clean-lines.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 02 · 7 chambers</p>
+          <h3>Twinfall</h3>
+          <p>Turns are limited now. Drop single gems, then work out where both halves of a connected pair will land.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-03" aria-label="Ballast Shelves">
+      <label for="region-03" title="Ballast Shelves">03</label>
+      <article>
+        <img src="../media/region-stonework.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 03 · 5 chambers</p>
+          <h3>Ballast Shelves</h3>
+          <p>Ballast stops gems in midair. Use it as a shelf to hold a match together while the rest of the board falls.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-04" aria-label="Turntable">
+      <label for="region-04" title="Turntable">04</label>
+      <article>
+        <img src="../media/region-turntable.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 04 · 6 chambers</p>
+          <h3>Turntable</h3>
+          <p>Rotate a pair before you drop it. A quarter turn changes which gem lands first.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-05" aria-label="Slant Workshop">
+      <label for="region-05" title="Slant Workshop">05</label>
+      <article>
+        <img src="../media/region-leaning-rooms.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 05 · 5 chambers</p>
+          <h3>Slant Workshop</h3>
+          <p>Gravity pulls diagonally. Trace a path to the corner before you let go.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-06" aria-label="Keystone Arches">
+      <label for="region-06" title="Keystone Arches">06</label>
+      <article>
+        <img src="../media/region-weathervane.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 06 · 5 chambers</p>
+          <h3>Keystone Arches</h3>
+          <p>Match through a Keystone. The arch stays in place, ready for another match.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-07" aria-label="Lineworks">
+      <label for="region-07" title="Lineworks">07</label>
+      <article>
+        <img src="../media/region-lineworks.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 07 · 5 chambers</p>
+          <h3>Lineworks</h3>
+          <p>Fill an entire row or column. Even gems of different colors can clear together here.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-08" aria-label="Cascade Steps">
+      <label for="region-08" title="Cascade Steps">08</label>
+      <article>
+        <img src="../media/region-chain-reaction.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 08 · 5 chambers</p>
+          <h3>Cascade Steps</h3>
+          <p>Look one match ahead. The gaps you leave behind can bring three more gems together.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-09" aria-label="Turnclock">
+      <label for="region-09" title="Turnclock">09</label>
+      <article>
+        <img src="../media/region-clockwork.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 09 · 5 chambers</p>
+          <h3>Turnclock</h3>
+          <p>Count your placements. Get the board ready before the direction of gravity changes.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-10" aria-label="Inward Well">
+      <label for="region-10" title="Inward Well">10</label>
+      <article>
+        <img src="../media/region-the-core.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 10 · 5 chambers</p>
+          <h3>Inward Well</h3>
+          <p>Gems fall toward the center. Keep a path open or the next piece can block the well.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-11" aria-label="Fracture Gallery">
+      <label for="region-11" title="Fracture Gallery">11</label>
+      <article>
+        <img src="../media/region-shardstones.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 11 · 6 chambers</p>
+          <h3>Fracture Gallery</h3>
+          <p>Break a Shardstone to open a cell, then use that space to finish a match.</p>
+        </div>
+      </article>
+      <input type="radio" name="region" id="region-12" aria-label="Prism Relay">
+      <label for="region-12" title="Prism Relay">12</label>
+      <article>
+        <img src="../media/region-great-prism.webp" width="720" height="616" alt="" loading="lazy">
+        <div>
+          <p class="eyebrow">Region 12 · 6 chambers</p>
+          <h3>Prism Relay</h3>
+          <p>Each color match shifts gravity again. Plan where the remaining gems will fall after each clear.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section modes" aria-labelledby="modes-heading">
+  <div class="wrap feature">
+    <div class="story">
+      <p class="eyebrow">Beyond the campaign</p>
+      <h2 id="modes-heading">A puzzle for today</h2>
+      <p>Daily Run gives everyone the same starting board for the day. Compare your solution with a friend before tomorrow’s board arrives.</p>
       <details>
-        <summary>Read the solution</summary>
-        <p>Turn gravity toward the bottom-right corner. Three pink gems line up diagonally and break the seal. The blue gems then match in a cascade.</p>
+        <summary>Gravity Lab</summary>
+        <p>Pick a practice puzzle and experiment with gravity. Try a different first turn and watch where the gems settle.</p>
+      </details>
+      <details>
+        <summary>Endless</summary>
+        <p>See how long you can keep going. Leave space for the next drop while you set up a cascade.</p>
+      </details>
+      <details>
+        <summary>Trophy Room</summary>
+        <p>Look back through the relics you’ve earned in individual chambers and the achievements you’ve collected across each region.</p>
       </details>
     </div>
-    <video class="puzzle-video" controls preload="none" playsinline width="540" height="960" poster="../media/prism-puzzle-poster.webp" aria-label="Silent Slantwise puzzle solution showing a diagonal pink match and a blue cascade">
-      <source src="../media/prism-puzzle.mp4" type="video/mp4">
-      <a href="../media/prism-puzzle.mp4">Open the silent puzzle clip</a>
-    </video>
-  </div>
-</section>
-<section class="section feature atlas-section" aria-labelledby="atlas-heading">
-  <div class="wrap feature-grid">
-    <div class="feature-copy">
-      <h2 id="atlas-heading">Chambers and daily puzzles</h2>
-      <p>Follow the campaign through chambers with new gravity rules. Practise in the Gravity Lab, chase a score in Endless, or start a fresh Daily Run.</p>
-    </div>
-    <div class="atlas-art"><img src="../media/prism-atlas.webp" alt="The Gravity Prism campaign atlas with illustrated landmarks and chamber progress." width="560" height="1212" loading="lazy" decoding="async"></div>
+    <img src="../media/prism-key-art.webp" alt="A beam splits into colored light among floating gems." loading="lazy">
   </div>
 </section>
 </main>
-<footer class="footer closing">
+<footer class="footer">
   <div class="wrap footer-inner">
     <div>
-      <a class="brand" href="../"><img src="../media/bug.svg" width="34" height="34" alt="">Still Buggy Games</a>
+      <a class="brand" href="../"><img src="../media/bug.svg?v=2" width="34" height="34" alt="">Still Buggy Games</a>
       <p>Indie games by <a href="https://github.com/BuggyButLearning">BuggyButLearning</a>.</p>
     </div>
     <nav aria-label="Footer navigation">

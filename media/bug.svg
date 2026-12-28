@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#f2bd70"/><path fill="none" stroke="#1e160e" stroke-width="2.6" stroke-linecap="round" d="m18 14-3-4m15 4 3-4M9 20l5 2m20 0 5-2M8 29l6-1m20 0 6 1M12 37l5-4m14 0 5 4"/><path fill="#1e160e" d="M24 12c6.5 0 11 6 11 13.5S30 38 24 38s-11-5-11-12.5S17.5 12 24 12Z"/><path stroke="#f2bd70" stroke-width="2.8" stroke-linecap="round" d="M24 21v12m-5-15h.1m9.9 0h.1"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Still Buggy Games cat bug</title>
+  <rect width="64" height="64" rx="16" fill="#ffcc75"/>
+  <g fill="none" stroke="#101b31" stroke-width="3.5" stroke-linecap="round">
+    <path d="M28 18 24 8m12 10 4-10M16 36l-8-3m9 9-10 2m13 4-7 6m35-18 8-3m-9 9 10 2m-13 4 7 6"/>
+  </g>
+  <g fill="#101b31">
+    <circle cx="24" cy="8" r="3"/><circle cx="40" cy="8" r="3"/>
+    <ellipse cx="32" cy="41" rx="18" ry="18"/>
+    <path d="M13 24 12 11Q12 8 15 10L25 16Q32 14 39 16L49 10Q52 8 52 11L51 24C55 42 9 42 13 24Z"/>
+  </g>
+  <path fill="#ff7554" d="M16 15 22 19 17 22ZM48 15 42 19 47 22ZM30 37v18c-9-1-14-9-11-19ZM34 37v18c9-1 14-9 11-19Z"/>
+  <g fill="#101b31">
+    <circle cx="24" cy="42" r="3.3"/><circle cx="40" cy="42" r="3.3"/>
+    <circle cx="26" cy="49" r="2"/><circle cx="38" cy="49" r="2"/>
+  </g>
+  <g fill="#fff6da">
+    <ellipse cx="23" cy="26" rx="3" ry="4"/><ellipse cx="41" cy="26" rx="3" ry="4"/>
+    <path d="M29 28h6l-3 3Z"/>
+  </g>
+</svg>

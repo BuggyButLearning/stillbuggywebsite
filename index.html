@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Still Buggy Games | Furvivors and Gravity Prism</title>
-<meta name="description" content="Two indie games from BuggyButLearning. Build spells in Furvivors and turn gravity in Gravity Prism: Gem Match.">
+<meta name="description" content="Two indie games in development by BuggyButLearning. Explore Furvivors and Gravity Prism: Gem Match.">
 <meta name="site-kind" content="gaming">
 <meta name="page-type" content="software">
-<meta name="theme-color" content="#130e0c">
+<meta name="theme-color" content="#0d1729">
 <link rel="canonical" href="https://stillbuggy.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Buggy Games">
 <meta property="og:title" content="Still Buggy Games | Furvivors and Gravity Prism">
-<meta property="og:description" content="Two indie games from BuggyButLearning. Build spells in Furvivors and turn gravity in Gravity Prism: Gem Match.">
+<meta property="og:description" content="Two indie games in development by BuggyButLearning. Explore Furvivors and Gravity Prism: Gem Match.">
 <meta property="og:url" content="https://stillbuggy.com/">
 <meta property="og:image" content="https://stillbuggy.com/media/still-buggy-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="./media/bug.svg" type="image/svg+xml">
+<link rel="icon" href="./media/bug.svg?v=2" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/motion/motion.css">
 <link rel="stylesheet" href="./css/site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -24,11 +24,10 @@
 <script type="module" src="./assets/moments/moments.js"></script>
 </head>
 <body class="home">
-<!-- Gaming. Photo hero, warm black and gold, Archivo, centre navigation, dark footer, word-highlight. Prism has a cool stone ground. -->
 <header class="nav">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="wrap nav-inner">
-    <a class="brand" href="./" aria-label="Still Buggy Games home"><img src="./media/bug.svg" width="34" height="34" alt=""><span>Still Buggy<span class="brand-games"> Games</span></span></a>
+    <a class="brand" href="./" aria-label="Still Buggy Games home"><img src="./media/bug.svg?v=2" width="34" height="34" alt="">Still Buggy Games</a>
     <nav class="nav__links" aria-label="Main navigation">
       <a class="nav__link" href="./furvivors/">Furvivors</a>
       <a class="nav__link" href="./gravity-prism/">Gravity Prism</a>
@@ -37,42 +36,55 @@
   </div>
 </header>
 <main id="main">
-<section class="hero hero--photo fur-hero studio-hero" aria-labelledby="hero-h" data-enter>
-  <picture class="hero-art" data-enter-media>
-    <source media="(max-width: 720px)" srcset="./media/furvivors-hero-mobile.webp">
-    <img src="./media/furvivors-hero.webp" alt="" width="1438" height="810" fetchpriority="high">
+<section class="hero fur-hero" data-enter aria-labelledby="hero-h">
+  <picture class="fur-hero-art" data-enter-media>
+    <source media="(max-width: 620px)" srcset="./media/furvivors-hero-mobile.webp">
+    <img src="./media/furvivors-hero.webp" width="1438" height="810" alt="" fetchpriority="high">
   </picture>
-  <div class="wrap hero-inner">
-    <div class="hero-copy hero-text">
-      <p class="genre"><span></span> Cat arena roguelite</p>
-      <h1 id="hero-h">Furvivors</h1>
-      <p class="hero-lead hero__lead t-lead">Build spells. Dodge the horde. Stay a tiny cat.</p>
-      <div class="actions btn-row">
+  <div class="wrap fur-hero-grid">
+    <div class="hero-text game-hero-copy">
+      <p class="eyebrow">Cat arena roguelite <span aria-hidden="true">·</span> In development</p>
+      <h1 class="fur-wordmark" id="hero-h"><img src="./media/furvivors-wordmark.webp" width="900" height="254" alt="Furvivors"></h1>
+      <p class="game-intro hero__lead">Build spells. Dodge the horde. Stay a tiny cat.</p>
+      <div class="actions">
         <a class="btn btn--primary" href="./furvivors/">Explore Furvivors <span aria-hidden="true">→</span></a>
-        <a class="btn btn--secondary" href="https://discord.gg/ZUhqyaJGs">Join the Discord</a>
+        <a class="btn btn--secondary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
 </section>
-<section class="section feature prism-feature" id="gravity-prism" data-moment="word-highlight" aria-labelledby="prism-heading">
-  <div class="wrap feature-grid">
-    <div class="feature-copy">
-      <p class="genre"><span></span> Gravity puzzle</p>
-      <h2 id="prism-heading">Gravity Prism:<br>Gem Match</h2>
-      <p class="mo-wh__text">Turn <strong>gravity</strong> to line up three matching gems. One turn can start a cascade across the chamber.</p>
-      <div class="actions btn-row"><a class="btn btn--primary" href="./gravity-prism/">Explore Gravity Prism <span aria-hidden="true">→</span></a></div>
+<section class="game-hero prism-hero prism" aria-labelledby="prism-heading">
+  <div class="wrap game-hero-grid">
+    <div class="game-hero-copy">
+      <p class="eyebrow">Gravity puzzle <span aria-hidden="true">·</span> In development</p>
+      <h2 class="prism-title" id="prism-heading">Gravity Prism <span>Gem Match</span></h2>
+      <p class="game-intro">Turn gravity to line up three gems. One match can start a cascade.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="./gravity-prism/">Explore Gravity Prism <span aria-hidden="true">→</span></a>
+      </div>
     </div>
-    <div class="prism-gallery">
-      <img src="./media/prism-key-art.webp" alt="Crystals float above an underground chamber." width="560" height="840" loading="lazy" decoding="async">
-      <img src="./media/prism-first-light.webp" alt="A Gravity Prism chamber with gems and directional controls." width="560" height="1212" loading="lazy" decoding="async">
+    <div class="game-hero-art prism-art">
+      <picture>
+        <source media="(max-width: 620px)" srcset="./media/prism-landmark-mobile.webp">
+        <img src="./media/prism-landmark.webp" width="928" height="794" alt="The Great Prism refracts a beam into a spectrum inside a cavern." loading="lazy">
+      </picture>
     </div>
   </div>
 </section>
+<section class="section studio-community" id="community" data-moment="word-highlight" aria-labelledby="community-heading">
+  <div class="wrap community-inner">
+    <div>
+      <h2 id="community-heading">Still Buggy Games</h2>
+      <p class="mo-wh__text">Both games are in development. Join our <strong>shared Discord</strong> to compare spell builds and puzzle solutions. Steam pages are coming soon.</p>
+    </div>
+    <a class="btn btn--primary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
 </main>
-<footer class="footer closing">
+<footer class="footer">
   <div class="wrap footer-inner">
     <div>
-      <a class="brand" href="./"><img src="./media/bug.svg" width="34" height="34" alt="">Still Buggy Games</a>
+      <a class="brand" href="./"><img src="./media/bug.svg?v=2" width="34" height="34" alt="">Still Buggy Games</a>
       <p>Indie games by <a href="https://github.com/BuggyButLearning">BuggyButLearning</a>.</p>
     </div>
     <nav aria-label="Footer navigation">

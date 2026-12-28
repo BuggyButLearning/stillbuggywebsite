@@ -4,31 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Furvivors | Still Buggy Games</title>
-<meta name="description" content="Build spells inside orbs and dodge the horde as a tiny cat. See Furvivors gameplay and join the Still Buggy Games Discord.">
+<meta name="description" content="A cat arena roguelite where you build spells inside orbs and dodge the horde.">
 <meta name="site-kind" content="gaming">
 <meta name="page-type" content="software">
-<meta name="theme-color" content="#130e0c">
+<meta name="theme-color" content="#0d1729">
 <link rel="canonical" href="https://stillbuggy.com/furvivors/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Buggy Games">
 <meta property="og:title" content="Furvivors | Still Buggy Games">
-<meta property="og:description" content="Build spells inside orbs and dodge the horde as a tiny cat. See Furvivors gameplay and join the Still Buggy Games Discord.">
+<meta property="og:description" content="A cat arena roguelite where you build spells inside orbs and dodge the horde.">
 <meta property="og:url" content="https://stillbuggy.com/furvivors/">
 <meta property="og:image" content="https://stillbuggy.com/media/still-buggy-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../media/bug.svg" type="image/svg+xml">
+<link rel="icon" href="../media/bug.svg?v=2" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/motion/motion.css">
 <link rel="stylesheet" href="../css/site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script type="module" src="../assets/motion/motion.js"></script>
 <script type="module" src="../assets/moments/moments.js"></script>
+<script defer src="gallery.js"></script>
 </head>
 <body class="fur">
-<!-- Gaming. Photo hero, warm black and gold, Archivo, centre navigation, dark footer, word-highlight. Prism has a cool stone ground. -->
 <header class="nav">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="wrap nav-inner">
-    <a class="brand" href="../" aria-label="Still Buggy Games home"><img src="../media/bug.svg" width="34" height="34" alt=""><span>Still Buggy<span class="brand-games"> Games</span></span></a>
+    <a class="brand" href="../" aria-label="Still Buggy Games home"><img src="../media/bug.svg?v=2" width="34" height="34" alt="">Still Buggy Games</a>
     <nav class="nav__links" aria-label="Main navigation">
       <a class="nav__link" href="../furvivors/" aria-current="page">Furvivors</a>
       <a class="nav__link" href="../gravity-prism/">Gravity Prism</a>
@@ -37,52 +37,136 @@
   </div>
 </header>
 <main id="main">
-<section class="hero hero--photo fur-hero " aria-labelledby="hero-h" data-enter>
-  <picture class="hero-art" data-enter-media>
-    <source media="(max-width: 720px)" srcset="../media/furvivors-hero-mobile.webp">
-    <img src="../media/furvivors-hero.webp" alt="" width="1438" height="810" fetchpriority="high">
+<section class="hero fur-hero" data-enter aria-labelledby="hero-h">
+  <picture class="fur-hero-art" data-enter-media>
+    <source media="(max-width: 620px)" srcset="../media/furvivors-hero-mobile.webp">
+    <img src="../media/furvivors-hero.webp" width="1438" height="810" alt="" fetchpriority="high">
   </picture>
-  <div class="wrap hero-inner">
-    <div class="hero-copy hero-text">
-      <p class="genre"><span></span> Cat arena roguelite · In development</p>
-      <h1 id="hero-h">Furvivors</h1>
-      <p class="hero-lead hero__lead t-lead">Build a spell inside an orb, then dodge the horde as a tiny cat.</p>
-      <div class="actions btn-row">
+  <div class="wrap fur-hero-grid">
+    <div class="hero-text game-hero-copy">
+      <p class="eyebrow">Cat arena roguelite <span aria-hidden="true">·</span> In development</p>
+      <h1 class="fur-wordmark" id="hero-h"><img src="../media/furvivors-wordmark.webp" width="900" height="254" alt="Furvivors"></h1>
+      <p class="game-intro hero__lead">Your orb fires. You dodge. Can you survive 20 waves?</p>
+      <div class="actions">
         <a class="btn btn--primary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
-        <a class="btn btn--secondary" href="#gameplay">Watch gameplay</a>
+        <a class="btn btn--secondary" href="#gameplay">Watch gameplay <span aria-hidden="true">↓</span></a>
       </div>
     </div>
   </div>
 </section>
-<section class="section feature play-section" id="gameplay" data-moment="word-highlight" aria-labelledby="gameplay-heading">
-  <div class="wrap">
-    <header class="section-head">
-      <h2 id="gameplay-heading">A wave of Furvivors</h2>
-      <p class="mo-wh__text">Stay out of the horde as your <strong>orb</strong> fires. Between waves, change the relics inside it and see how the next volley behaves.</p>
-    </header>
-    <video class="gameplay-video" controls preload="none" playsinline width="960" height="540" poster="../media/furvivors-wave.webp" aria-label="Silent Furvivors gameplay showing a cat dodging arena enemies as a spell fires">
-      <source src="../media/furvivors-gameplay.mp4" type="video/mp4">
-      <a href="../media/furvivors-gameplay.mp4">Open the silent gameplay clip</a>
+<section class="section arena" id="gameplay" aria-labelledby="arena-heading">
+  <div class="wrap feature">
+    <div class="story">
+      <p class="eyebrow">Gameplay · 20 seconds</p>
+      <h2 id="arena-heading">Inside the arena</h2>
+      <p id="arena-description">Watch the mice close in from both sides. The cat slips through a gap and catches the pack in a burst of fire.</p>
+    </div>
+    <video controls playsinline preload="none" width="1280" height="720"
+           poster="../media/furvivors-arena-reel.webp" src="../media/furvivors-arena-reel.mp4"
+           aria-label="Furvivors gameplay, silent video" aria-describedby="arena-description">
+      <a href="../media/furvivors-arena-reel.mp4">Watch the Furvivors gameplay clip</a>
     </video>
+    <div class="actions">
+      <a class="btn btn--secondary" href="#cats">Meet the cats <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <div class="wrap screenshots">
+    <h3 id="shots-heading">Gameplay screenshots</h3>
+    <div class="shots" role="group" aria-labelledby="shots-heading">
+      <a href="../media/furvivors-horde.webp">
+        <img src="../media/furvivors-horde.webp" width="1920" height="1080" loading="lazy" alt="A burst of fire hits a line of mice in wave 12.">
+      </a>
+      <a href="../media/furvivors-chase.webp">
+        <img src="../media/furvivors-chase.webp" width="1920" height="1080" loading="lazy" alt="A cat dodges a curved line of mice on a blue stone floor.">
+      </a>
+      <a href="../media/furvivors-strike.webp">
+        <img src="../media/furvivors-strike.webp" width="1920" height="1080" loading="lazy" alt="A circular attack strikes several enemies near a paw marker.">
+      </a>
+      <a href="../media/furvivors-orb.webp">
+        <img src="../media/furvivors-orb.webp" width="1024" height="576" loading="lazy" alt="The orb builder shows a projectile relic, two empty slots and an arena preview.">
+      </a>
+    </div>
+    <dialog aria-label="Gameplay screenshots">
+      <div class="viewer-tools">
+        <button type="button" data-prev aria-label="Previous screenshot">←</button>
+        <span aria-live="polite"></span>
+        <button type="button" data-next aria-label="Next screenshot">→</button>
+        <button type="button" data-close autofocus>Close</button>
+      </div>
+      <a class="original" aria-label="Open original screenshot"><img alt=""></a>
+    </dialog>
   </div>
 </section>
-<section class="section feature loadout-section" aria-labelledby="loadout-heading">
-  <div class="wrap feature-grid">
-    <div class="feature-copy">
-      <h2 id="loadout-heading">Spells between waves</h2>
-      <p>Spend the rewards from a wave on an attack, a passive, or a relic. Rearrange the relics inside your orb and watch the spell fire in the build preview.</p>
+<section class="section cast-section" id="cats" data-moment="word-highlight" aria-labelledby="cast-heading">
+  <div class="wrap">
+    <header class="game-section-head">
+      <h2 id="cast-heading">The cats and their spells</h2>
+      <p class="mo-wh__text">Your first <strong>relic</strong> comes with your cat. Whiskers shoots straight ahead, Claws swings an axe through a crowd, and Salem sends lightning jumping from one enemy to the next.</p>
+    </header>
+    <div class="cast-list">
+      <article>
+        <h3>Whiskers</h3>
+        <div class="portrait portrait--whiskers">
+          <img src="../media/furvivors-whiskers.webp" width="282" height="309" alt="" loading="lazy" decoding="async">
+        </div>
+        <p style="--relic: url(../media/relic-projectile.webp)">Straight shot</p>
+      </article>
+      <article>
+        <h3>Claws</h3>
+        <div class="portrait portrait--claws">
+          <img src="../media/furvivors-claws.webp" width="342" height="330" alt="" loading="lazy" decoding="async">
+        </div>
+        <p style="--relic: url(../media/relic-axe.webp)">Axe</p>
+      </article>
+      <article>
+        <h3>Salem</h3>
+        <div class="portrait portrait--salem">
+          <img src="../media/furvivors-salem.webp" width="354" height="330" alt="" loading="lazy" decoding="async">
+        </div>
+        <p style="--relic: url(../media/relic-chain-lightning.webp)">Chain lightning</p>
+      </article>
     </div>
-    <div class="loadout-gallery">
-      <img src="../media/furvivors-orb.webp" alt="Furvivors loadout showing equipped orbs and relic slots." width="1024" height="576" loading="lazy" decoding="async">
-      <img src="../media/furvivors-arena.webp" alt="A cat and enemies on the arena’s blue stone floor." width="1024" height="576" loading="lazy" decoding="async">
+  </div>
+</section>
+<section class="section workshop" aria-labelledby="spell-heading">
+  <div class="wrap feature">
+    <div class="story">
+      <p class="eyebrow">Between waves</p>
+      <h2 id="spell-heading">One orb, two attacks</h2>
+      <p>Between waves, arrange relics inside your orb. It casts them in order. Put Damage Up before Double Cast and the bonus reaches both weapons that follow. Now a single cast sends out a shot and sweeps an axe through enemies up close.</p>
+      <details>
+        <summary>What if I need more range?</summary>
+        <p>Swap the axe for a second projectile. Both shots get the damage bonus, but you give up the wide sweep that protects you when enemies crowd in.</p>
+      </details>
+    </div>
+    <ol class="recipe" aria-label="Relics in casting order">
+      <li><img src="../media/relic-damage-up.webp" width="160" height="160" alt="" loading="lazy">Damage Up</li>
+      <li><img src="../media/relic-double-cast.webp" width="160" height="160" alt="" loading="lazy">Double Cast</li>
+      <li><img src="../media/relic-projectile.webp" width="112" height="112" alt="" loading="lazy">Projectile</li>
+      <li><img src="../media/relic-axe.webp" width="112" height="112" alt="" loading="lazy">Axe</li>
+    </ol>
+  </div>
+</section>
+<section class="section bosses" aria-labelledby="boss-heading">
+  <div class="wrap feature">
+    <div class="story">
+      <p class="eyebrow">Wave 10</p>
+      <h2 id="boss-heading">Here comes the bear</h2>
+      <p>One of three bear cubs charges into the arena halfway through your run. Leave yourself room to dodge twice. The cub can string its dashes together, and the smaller enemies keep coming.</p>
+      <p>Keep moving until the timer runs out. Make it to wave 20 and you’ll face a tiger cub with a pounce of its own.</p>
+    </div>
+    <div class="pack" aria-hidden="true">
+      <img src="../media/bear-cub-black.webp" width="660" height="440" alt="" loading="lazy">
+      <img src="../media/bear-cub-white.webp" width="660" height="440" alt="" loading="lazy">
+      <img src="../media/bear-cub.webp" width="660" height="440" alt="" loading="lazy">
     </div>
   </div>
 </section>
 </main>
-<footer class="footer closing">
+<footer class="footer">
   <div class="wrap footer-inner">
     <div>
-      <a class="brand" href="../"><img src="../media/bug.svg" width="34" height="34" alt="">Still Buggy Games</a>
+      <a class="brand" href="../"><img src="../media/bug.svg?v=2" width="34" height="34" alt="">Still Buggy Games</a>
       <p>Indie games by <a href="https://github.com/BuggyButLearning">BuggyButLearning</a>.</p>
     </div>
     <nav aria-label="Footer navigation">
