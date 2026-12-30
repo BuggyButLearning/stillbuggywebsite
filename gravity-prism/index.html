@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../media/bug.svg?v=2" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/motion/motion.css">
-<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/site.css?v=prism2">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script type="module" src="../assets/motion/motion.js"></script>
 <script type="module" src="../assets/moments/moments.js"></script>
@@ -37,21 +37,19 @@
 </header>
 <main id="main">
 <section class="hero game-hero prism-hero" data-enter aria-labelledby="hero-h">
+  <picture class="game-hero-art" data-enter-media>
+    <source media="(max-width: 760px)" srcset="../media/prism-hero-mobile.webp">
+    <img src="../media/prism-hero.webp" width="1672" height="941" alt="" fetchpriority="high">
+  </picture>
   <div class="wrap game-hero-grid">
     <div class="hero-text game-hero-copy">
       <p class="eyebrow">Gravity puzzle <span aria-hidden="true">·</span> In development</p>
       <h1 class="prism-title" id="hero-h">Gravity Prism <span>Gem Match</span></h1>
-      <p class="game-intro hero__lead">Turn gravity to line up three gems. One match can start a cascade.</p>
+      <p class="game-intro hero__lead">Turn gravity. Line up three gems and start a cascade.</p>
       <div class="actions">
         <a class="btn btn--primary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
         <a class="btn btn--secondary" href="#turn">See a turn <span aria-hidden="true">↓</span></a>
       </div>
-    </div>
-    <div class="game-hero-art prism-art" data-enter-media>
-      <picture>
-        <source media="(max-width: 620px)" srcset="../media/prism-landmark-mobile.webp">
-        <img src="../media/prism-landmark.webp" width="928" height="794" alt="The Great Prism refracts a beam into a spectrum inside a cavern." fetchpriority="high">
-      </picture>
     </div>
   </div>
 </section>
