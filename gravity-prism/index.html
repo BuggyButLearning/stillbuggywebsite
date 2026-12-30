@@ -44,7 +44,7 @@
       <p class="game-intro hero__lead">Turn gravity to line up three gems. One match can start a cascade.</p>
       <div class="actions">
         <a class="btn btn--primary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
-        <a class="btn btn--secondary" href="#slantwise">Explore the chambers <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--secondary" href="#turn">See a turn <span aria-hidden="true">↓</span></a>
       </div>
     </div>
     <div class="game-hero-art prism-art" data-enter-media>
@@ -55,15 +55,29 @@
     </div>
   </div>
 </section>
+<section class="section turn" id="turn" aria-labelledby="turn-heading">
+  <div class="wrap feature">
+    <div class="story">
+      <p class="eyebrow">How to play</p>
+      <h2 id="turn-heading">One turn, two matches</h2>
+      <p>Turn gravity down and to the right. Three pink gems line up diagonally and break the gold seal. When they disappear, the blue gems slide together for a second match.</p>
+      <div class="actions"><a class="btn btn--secondary" href="#slantwise">Explore the chambers <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="boards">
+      <div>Before<img src="../media/prism-before.webp" width="410" height="410" loading="lazy" alt="A pink gem separates the blue gems along the bottom. A gold seal surrounds another pink gem two rows above."></div>
+      <div>After the turn<img src="../media/prism-after.webp" width="410" height="410" loading="lazy" alt="A bright diagonal connects the bottom pink gem to the sealed gem on the right."></div>
+    </div>
+  </div>
+</section>
 <section class="section chambers-section" id="slantwise" data-moment="word-highlight" aria-labelledby="chambers-heading">
   <div class="wrap">
     <header class="game-section-head">
-      <h2 id="chambers-heading">The glass chambers</h2>
-      <p class="mo-wh__text">Clear <strong>66 chambers</strong> across 12 regions. Choose a region to see how its puzzles work.</p>
+      <h2 id="chambers-heading">The first two regions</h2>
+      <p class="mo-wh__text">Start with unlimited turns in <strong>Turning Pools</strong>, then try planning each drop in Twinfall.</p>
     </header>
-    <div class="atlas" role="radiogroup" aria-label="Campaign regions">
+    <div class="atlas" role="radiogroup" aria-label="First two regions">
       <input type="radio" name="region" id="region-01" aria-label="Turning Pools" checked>
-      <label for="region-01" title="Turning Pools">01</label>
+      <label for="region-01">Turning Pools</label>
       <article>
         <img src="../media/region-first-turn.webp" width="720" height="616" alt="" loading="lazy">
         <div>
@@ -73,113 +87,13 @@
         </div>
       </article>
       <input type="radio" name="region" id="region-02" aria-label="Twinfall">
-      <label for="region-02" title="Twinfall">02</label>
+      <label for="region-02">Twinfall</label>
       <article>
         <img src="../media/region-clean-lines.webp" width="720" height="616" alt="" loading="lazy">
         <div>
           <p class="eyebrow">Region 02 · 7 chambers</p>
           <h3>Twinfall</h3>
           <p>Turns are limited now. Drop single gems, then work out where both halves of a connected pair will land.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-03" aria-label="Ballast Shelves">
-      <label for="region-03" title="Ballast Shelves">03</label>
-      <article>
-        <img src="../media/region-stonework.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 03 · 5 chambers</p>
-          <h3>Ballast Shelves</h3>
-          <p>Ballast stops gems in midair. Use it as a shelf to hold a match together while the rest of the board falls.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-04" aria-label="Turntable">
-      <label for="region-04" title="Turntable">04</label>
-      <article>
-        <img src="../media/region-turntable.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 04 · 6 chambers</p>
-          <h3>Turntable</h3>
-          <p>Rotate a pair before you drop it. A quarter turn changes which gem lands first.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-05" aria-label="Slant Workshop">
-      <label for="region-05" title="Slant Workshop">05</label>
-      <article>
-        <img src="../media/region-leaning-rooms.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 05 · 5 chambers</p>
-          <h3>Slant Workshop</h3>
-          <p>Gravity pulls diagonally. Trace a path to the corner before you let go.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-06" aria-label="Keystone Arches">
-      <label for="region-06" title="Keystone Arches">06</label>
-      <article>
-        <img src="../media/region-weathervane.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 06 · 5 chambers</p>
-          <h3>Keystone Arches</h3>
-          <p>Match through a Keystone. The arch stays in place, ready for another match.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-07" aria-label="Lineworks">
-      <label for="region-07" title="Lineworks">07</label>
-      <article>
-        <img src="../media/region-lineworks.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 07 · 5 chambers</p>
-          <h3>Lineworks</h3>
-          <p>Fill an entire row or column. Even gems of different colors can clear together here.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-08" aria-label="Cascade Steps">
-      <label for="region-08" title="Cascade Steps">08</label>
-      <article>
-        <img src="../media/region-chain-reaction.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 08 · 5 chambers</p>
-          <h3>Cascade Steps</h3>
-          <p>Look one match ahead. The gaps you leave behind can bring three more gems together.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-09" aria-label="Turnclock">
-      <label for="region-09" title="Turnclock">09</label>
-      <article>
-        <img src="../media/region-clockwork.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 09 · 5 chambers</p>
-          <h3>Turnclock</h3>
-          <p>Count your placements. Get the board ready before the direction of gravity changes.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-10" aria-label="Inward Well">
-      <label for="region-10" title="Inward Well">10</label>
-      <article>
-        <img src="../media/region-the-core.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 10 · 5 chambers</p>
-          <h3>Inward Well</h3>
-          <p>Gems fall toward the center. Keep a path open or the next piece can block the well.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-11" aria-label="Fracture Gallery">
-      <label for="region-11" title="Fracture Gallery">11</label>
-      <article>
-        <img src="../media/region-shardstones.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 11 · 6 chambers</p>
-          <h3>Fracture Gallery</h3>
-          <p>Break a Shardstone to open a cell, then use that space to finish a match.</p>
-        </div>
-      </article>
-      <input type="radio" name="region" id="region-12" aria-label="Prism Relay">
-      <label for="region-12" title="Prism Relay">12</label>
-      <article>
-        <img src="../media/region-great-prism.webp" width="720" height="616" alt="" loading="lazy">
-        <div>
-          <p class="eyebrow">Region 12 · 6 chambers</p>
-          <h3>Prism Relay</h3>
-          <p>Each color match shifts gravity again. Plan where the remaining gems will fall after each clear.</p>
         </div>
       </article>
     </div>
@@ -191,18 +105,9 @@
       <p class="eyebrow">Beyond the campaign</p>
       <h2 id="modes-heading">A puzzle for today</h2>
       <p>Daily Run gives everyone the same starting board for the day. Compare your solution with a friend before tomorrow’s board arrives.</p>
-      <details>
-        <summary>Gravity Lab</summary>
-        <p>Pick a practice puzzle and experiment with gravity. Try a different first turn and watch where the gems settle.</p>
-      </details>
-      <details>
-        <summary>Endless</summary>
-        <p>See how long you can keep going. Leave space for the next drop while you set up a cascade.</p>
-      </details>
-      <details>
-        <summary>Trophy Room</summary>
-        <p>Look back through the relics you’ve earned in individual chambers and the achievements you’ve collected across each region.</p>
-      </details>
+      <div class="actions">
+        <a class="btn btn--primary" href="https://discord.gg/ZUhqyaJGs">Join the Discord <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
     <img src="../media/prism-key-art.webp" alt="A beam splits into colored light among floating gems." loading="lazy">
   </div>

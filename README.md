@@ -23,6 +23,6 @@ Check each character’s sheet, frame and starting relic in the Furvivors charac
 
 ### Checking the campaign and domain
 
-Keep the region selector in campaign order from PrismFall’s levels/wings.ts. Verify that all twelve labels select the matching illustration and rule with JavaScript disabled. Use the arrow keys to move between regions. When changing the hero copy, check the actions at 320 × 700 as well as desktop widths.
+Limit the public preview to Turning Pools and Twinfall. Verify that exactly two labels appear and select the matching illustration and rule with JavaScript disabled. Use the arrow keys to move between regions. When changing the hero copy, check the actions at 320 × 700 as well as desktop widths.
 
 For a certificate warning, check the Pages certificate state and the DNS health of both hosts. A successful HTTP request does not confirm that HTTPS works. Follow [GitHub’s troubleshooting steps](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https) if provisioning stalls. Verify both hostnames redirect to the secure canonical URL without losing the page path.
